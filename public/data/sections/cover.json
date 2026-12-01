@@ -74,7 +74,6 @@
             "name": "Noida, Uttar Pradesh, India"
           },
           "sameAs": [
-            "https://www.wikidata.org/wiki/Q141392257",
             "https://www.linkedin.com/in/theadarshshukla/",
             "https://github.com/Theadarshshukla",
             "https://www.instagram.com/the_adarshshukla",
@@ -108,7 +107,18 @@
           "isbn": "9789334496499",
           "inLanguage": "hi",
           "genre": "Hindi Novella / Literature"
+        },
+         {
+          "@type": "Poetry ",
+          "@id": "https://adarshshukla.in/",
+          "name": "मिश्री तुमने हीरा खोया",
+          "author": {
+            "@id": "https://adarshshukla.in/"
+          },
+          "inLanguage": "hi",
+          "genre": "Hindi Poetry"
         }
+
       ]
     }
   },
@@ -191,7 +201,7 @@
                     "id": 5,
                     "label": "Instagram",
                     "link": {
-                        "href": "https://www.instagram.com/theadarshshukla", 
+                        "href": "https://www.instagram.com/the_adarshshukla", 
                         "tooltipString": "see_on_instagram"
                     },
                     "faIcon": "fa-brands fa-instagram"
@@ -231,7 +241,7 @@
                     },
                     "locales": {
                         "en": {
-                            "text": "<p><b>{{ADARSH SHUKLA}} (@theadarshshukla) </b>, a Data Analyst and Computer Science student at Maharishi University of Information Technology (MUIT).</p><p>Bridging technical logic with creative storytelling, I specialize in data analytics, Python, Advanced SQL, and Power BI, alongside my journey as a published Hindi author and poet.</p><p>Whether building data-driven dashboards, solving complex DSA problems, SQL queries, crafting literary works like <i>'इलाहाबाद की संगिनी'</i> and <i>'मिश्री तुमने हीरा खोया'</i></p><p> I look forward to [[collaborating with you!]]</p>"
+                            "text": "<p><b>{{ADARSH SHUKLA}} (@theadarshshukla) </b>, a Data Analyst and Computer Science student at Maharishi University of Information Technology (MUIT).</p><p>Bridging technical logic with creative storytelling, I specialize in data analytics, Python, Advanced SQL, and Power BI, alongside my journey as a published Hindi author and poet.</p><p>Whether building data-driven dashboards, solving complex DSA problems, SQL queries, crafting literary works like <i>'इलाहाबाद की संगिनी'</i> and <i>'मिश्री तुमने हीरा खोया'</i></p><p> I look forward to [[collaborating with you!]] as Kavi Adarsh Shukla</p>"
                         },
                         "es": {
                             "text": "<p>Hola, soy <b>{{ADARSH SHUKLA}}</b>, analista de datos y estudiante de Informática y Ciencia de Datos en la Universidad Maharishi de Tecnología de la Información (MUIT).</p><p>Combino la analítica de datos, Python, SQL y Power BI con mi faceta creativa como poeta y escritor en hindi para convertir números en estrategias claras.</p><p>¡Espero con interés [[colaborar contigo!]]</p>"
